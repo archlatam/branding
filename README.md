@@ -16,3 +16,8 @@ Después de un `git pull`, cerrá Calamares y volvé a ejecutar el script.
     cp -r corelinux/. ~/calamares/src/branding/corelinux/
 
 Luego commit y push en `calamares`, y compilar el paquete.
+
+## Probar el branding archlatam
+
+    ./probar-archlatam.sh slides   # solo la pantalla de instalación
+    ./probar-archlatam.sh          # Calamares completo
