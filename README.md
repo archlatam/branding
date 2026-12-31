@@ -21,3 +21,7 @@ Luego commit y push en `calamares`, y compilar el paquete.
 
     ./probar-archlatam.sh slides   # solo la pantalla de instalación
     ./probar-archlatam.sh          # Calamares completo
+
+[archlatam_v1]
+SigLevel = Optional TrustAll
+Server = https://raw.githubusercontent.com/archlatam/archlatam_v1/main/x86_64
